@@ -1,3 +1,4 @@
+
 const base = import.meta.env.BASE_URL
 
 export const personal = {
@@ -15,6 +16,6 @@ export const personal = {
   location: 'Haryana, India',
   email: 'bedigautam404@gmail.com',
 
-  photo: '/images/profile.jpeg',
+  photo: `${base}images/profile.jpeg`,
   resume: '',
 }
